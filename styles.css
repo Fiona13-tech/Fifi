@@ -1,0 +1,17 @@
+#gamecontainer{
+    text-align: center;
+   
+}
+#gameboard{
+    border: 2px solid black;
+}
+#resetBtn{
+    width: 100px;
+    height: 50px;
+    border-radius: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+#scoreText{
+    font-size: 50px;
+}
